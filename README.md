@@ -1,6 +1,6 @@
 # Stonecutter multiloader template
 
-One shared source tree builds four targets with [Stonecutter](https://stonecutter.kikugie.dev/) 0.10:
+One shared source tree builds four targets with [Stonecutter](https://stonecutter.kikugie.dev/) 0.10.1:
 
 | Node | Minecraft | Loader | Node Java |
 | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ This is the default branch. The old per-version branches (`1.20`, `1.21`) are hi
 
 ## Requirements
 
-- Gradle 9.9.1 (wrapper). Stonecutter 0.10 needs Gradle 9.7+ running on **Java 25**.
+- Gradle 9.9.1 (wrapper). Stonecutter 0.10.1 needs Gradle 9.7+ running on **Java 25**.
 - `gradle/gradle-daemon-jvm.properties` requests JDK 25 and the Foojay resolver downloads it when missing, so `./gradlew` works from any installed JDK. Point your IDE's Gradle JVM at JDK 25.
 - Nodes still compile with their own Java 17/21 toolchains, provisioned the same way.
 - The template defines no unit tests, GameTests or server smoke run: `./gradlew build` compiles and packages every node and `test` is `NO-SOURCE`.
